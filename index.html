@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FeastBox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h1>FeastBox</h1>
+    <button onclick="show('menu')">Menu</button>
+    <button onclick="show('plans')">Plans</button>
+    <button onclick="show('book')">Book Now</button>
+    <button onclick="show('admin')">Admin</button>
+  </nav>
+
+  <div id="menu">
+    <h2>Weekly Menu</h2>
+    <p>Breakfast: Idli Sambar - Veg</p>
+    <p>Lunch: Rice + Chicken Curry - Non Veg</p>
+    <p>Dinner: Chapati + Paneer - Veg</p>
+  </div>
+
+  <div id="plans">
+    <h2>Our Plans</h2>
+    <p>Basic Plan - Rs.2000 per month</p>
+    <p>Healthy Plan - Rs.3000 per month</p>
+    <p>Choice Plan - Rs.4000 per month</p>
+  </div>
+
+  <div id="book">
+    <div id="book">
+  <h2>Book Your Plan</h2>
+  <input type="text" id="name" placeholder="Enter Your Name">
+  <input type="tel" id="phone" placeholder="Enter Phone Number">
+  <input type="date" id="date">
+  <select id="plan">
+    <option value="">Select Plan</option>
+    <option value="Basic">Basic Plan - Rs.2000</option>
+    <option value="Healthy">Healthy Plan - Rs.3000</option>
+    <option value="Choice">Choice Plan - Rs.4000</option>
+  </select>
+  <select id="pref">
+    <option value="">Select Preference</option>
+    <option value="Veg">Veg</option>
+    <option value="Non-Veg">Non-Veg</option>
+    <option value="Both">Both</option>
+  </select>
+  <button onclick="bookNow()">Book Now</button>
+  <p id="message"></p>
+</div>
+  </div>
+
+  <div id="admin">
+    <h2>Admin Panel</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Plan</th>
+        <th>Preference</th>
+        <th>Date</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="bookingList">
+    </tbody>
+  </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

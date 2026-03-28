@@ -1,0 +1,80 @@
+body {
+  font-family: Arial;
+  background: lightyellow;
+}
+
+nav {
+  background: black;
+  padding: 10px;
+}
+
+nav h1 {
+  color: orange;
+  display: inline;
+  margin-right: 20px;
+}
+
+nav button {
+  color: white;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 5px;
+  padding: 5px 10px;
+}
+
+nav button:hover {
+  background: orange;
+}
+
+h2 {
+  color: black;
+  margin: 20px;
+}
+
+p {
+  margin: 10px 20px;
+  padding: 10px;
+  background: white;
+  border-left: 4px solid orange;
+  width: 400px;
+}
+
+input, select {
+  display: block;
+  margin: 10px 20px;
+  padding: 8px;
+  width: 300px;
+  font-size: 16px;
+  border: 2px solid gray;
+  border-radius: 5px;
+}
+
+button {
+  margin: 10px 20px;
+  padding: 8px 20px;
+  background: orange;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+table {
+  margin: 20px;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+th {
+  background: black;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid gray;
+}
